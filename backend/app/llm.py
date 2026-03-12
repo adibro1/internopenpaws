@@ -21,9 +21,9 @@ def template_message(
 
     body = (
         f"Hi {donor_name},\n\n"
-        f"I wanted to reach out because we noticed we haven’t heard from you in a bit (last gift: {last}). "
+        f"I wanted to reach out because we noticed we haven't heard from you in a bit (last gift: {last}). "
         f"Your support has made a real difference (lifetime giving: ${lifetime_total_usd:,.0f}).\n\n"
-        f"If you’re still with us, would you be open to renewing your recurring gift this month? "
+        f"If you're still with us, would you be open to renewing your recurring gift this month? "
     )
     if events_last_6m > 0:
         body += "Also, thank you for joining recent events—those moments of community matter.\n\n"
@@ -31,9 +31,9 @@ def template_message(
         body += "If it helps, I can also share one recent win your past support helped unlock.\n\n"
 
     if channel == "sms":
-        body += "Reply here and I’ll send a quick link. Thank you either way.\n"
+        body += "Reply here and I'll send a quick link. Thank you either way.\n"
     else:
-        body += "If you’d like, I can send a quick link to update your recurring gift. Thank you either way.\n"
+        body += "If you'd like, I can send a quick link to update your recurring gift. Thank you either way.\n"
 
     body += "\nWarmly,\nFundraising Team"
     return subject, body
